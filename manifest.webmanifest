@@ -1,0 +1,24 @@
+{
+ "name": "Our Manager",
+ "short_name": "Our Manager",
+ "description": "HR portal of Amrit Malwa Capital Limited, Jalandhar",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#FAF6F0",
+ "theme_color": "#14213D",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
